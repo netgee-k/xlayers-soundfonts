@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-01-15",
+  "soundfonts": [
+    {
+      "id": "ct2mgm",
+      "name": "CT2MGM General MIDI",
+      "author": "unknown",
+      "size_bytes": 2170880,
+      "url": "https://github.com/netgee-k/xlayers-soundfonts/releases/download/v1/CT2MGM.SF2",
+      "category": "gm",
+      "license": "see source"
+    },
+    {
+      "id": "bells-pad-2",
+      "name": "Bells Pad 2",
+      "author": "unknown",
+      "size_bytes": 868352,
+      "url": "https://github.com/netgee-k/xlayers-soundfonts/releases/download/v1/Bells.Pad.2.sf3",
+      "category": "pad",
+      "license": "see source"
+    }
+  ]
+}
