@@ -37,7 +37,7 @@
       "size_bytes": 5090286,
       "sha256": "2022e29e2cc407f01f0098a5c30c097833355e4def201d805aec8862a9e202e2",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/1276_Soft_Tenor_Sax.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -49,7 +49,7 @@
       "size_bytes": 4138778,
       "sha256": "0e2f431caded8dd82955ebd65834780b5cafcdb1d01b67c1e2b86563f48514ac",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/142_Oboe_Stereo.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -61,7 +61,7 @@
       "size_bytes": 2219356,
       "sha256": "128462398fe4c3864de5a336dce42c79fa8f0dd6ab412ab50cd0e6f5c08d15e0",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/198_40s_Brass.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -73,7 +73,7 @@
       "size_bytes": 583662,
       "sha256": "1003c9648eb28d3f02cd342cad68b9e1d6858c5ddada783dc1a82187a5deca57",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/198_D10_Mellow_brass_VS.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -85,7 +85,7 @@
       "size_bytes": 1274018,
       "sha256": "eaaf633e541a8f939b6ca4bd871396064f9c992e7ce029f7654d5cd623723900",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/198_Hot_Saxophone_VS%2521.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -97,7 +97,7 @@
       "size_bytes": 973028,
       "sha256": "afb96a17fda1e46e250ae001850b763e200566e1878f45536c302498019f1947",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/198_U20_Trombone_VS.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -109,7 +109,7 @@
       "size_bytes": 312446,
       "sha256": "992a519b4d6a08908f8aa5da56add80bf003e75875a905c2d00c600b68f986ae",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/198_mute_Trumpet.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -121,7 +121,7 @@
       "size_bytes": 635472,
       "sha256": "3ae29aa4bbb536d95220d610caba75b9cc36bce634ba8277676441e8b877bb34",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/198_u20_alto_sax.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -133,7 +133,7 @@
       "size_bytes": 3404070,
       "sha256": "22bfb776d49b382e7feb8c1f4ddcdebd7686a25334efc79f103aec7f84e4d3fc",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/314_Good_trombone.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -145,7 +145,7 @@
       "size_bytes": 3769190,
       "sha256": "745a1474a6d5c71e24781ca88de0cb7ab03deeb55bf513292543a1be114a6529",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/4043_Tholen2.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -157,7 +157,7 @@
       "size_bytes": 2695216,
       "sha256": "f56826eee096bc4420c739d5dcb4099f507793be7d5c2f72669dc76fae352e0d",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/4043_Tholen5.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -169,7 +169,7 @@
       "size_bytes": 9723046,
       "sha256": "dc9a2b295a19bf389924d1ea69f04c08b0ff74ff8f784ff8dcf9d7ba9922c630",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/463_Tenor_Sax_1.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -181,7 +181,7 @@
       "size_bytes": 2525062,
       "sha256": "8feed8042ed2950f0fa011e76d8f649ee3e0254d2782e24b65c8ad44be7147d1",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/5_Brass_Lead.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -193,7 +193,7 @@
       "size_bytes": 919762,
       "sha256": "2b67da6bf2e0a73de578de5884c49061557d83db5603a6494df9eef08752a2ee",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/BollandBrassSection.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -205,7 +205,7 @@
       "size_bytes": 116104,
       "sha256": "179141b6bf9c8bc890f9c6fda09c0bd482f977e279987e5589c03443ae16b7bc",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Boston%2520Brass.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -217,7 +217,7 @@
       "size_bytes": 28019948,
       "sha256": "dd4c2578cbd529ebb022412248e61b396454c5ee41654a8c57a570f66d46b428",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Brass%25202%2520Octave.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -229,7 +229,7 @@
       "size_bytes": 1095844,
       "sha256": "677a8bd9fc0701be7f1d804ab885d4cc2cf237de0011c1e737cb5d5b174fd325",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/BrassSmooth.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -241,7 +241,7 @@
       "size_bytes": 2635346,
       "sha256": "a5ba9a97dde5fe1dfa63b2253a0b4d41a86380618646e16cb49470f25fb2d1d1",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Campbell%2527s%2520Tuba.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -253,7 +253,7 @@
       "size_bytes": 1724844,
       "sha256": "5a989bbcdafcc7e3b0e26fc99be6daabffe4381202c867dbdeef486065849b95",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Campbells%2520trombone.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -265,7 +265,7 @@
       "size_bytes": 401358,
       "sha256": "ef4578ac2bec62b3faf6bd3715382b5ba3326fc710ae064101242249dc756fbd",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/JJ%2527s_French_%2520Horn.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -277,7 +277,7 @@
       "size_bytes": 367646,
       "sha256": "91b68969d1ad1edd4bd50487a9fc17e31ed3dabce4a1939fff66f651f388c8b2",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/JJs_Horn_2001.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -289,7 +289,7 @@
       "size_bytes": 440762,
       "sha256": "f1e26899ee178fbb7bd298eb4517a1dca171582bb8f3b50476aea48240e43e2b",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/JL_Flugelhorn.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -301,7 +301,7 @@
       "size_bytes": 614810,
       "sha256": "d899a9c2594c62656f99bf19473d9ab5908cfd3ee42285bab63cab0428a68af3",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/JL_Trombone_New.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -313,7 +313,7 @@
       "size_bytes": 715796,
       "sha256": "c12cdb12a6e49f88280d5e57f591a7af657a2f04093848608f2597064115d72a",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/JL_Trumpet.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -325,7 +325,7 @@
       "size_bytes": 490358,
       "sha256": "5e83b74f7712d0590c774346b457a9238c80b6abbecfcee8cbdfa31803bf376a",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Joshua_Melodic_Trumpet.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -337,7 +337,7 @@
       "size_bytes": 14131472,
       "sha256": "2771629efc667fb32fb0e120c2a6c25c3951f75c38720ec2908f3b19bec9fb87",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/RolandOrchestralBrass.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -349,7 +349,7 @@
       "size_bytes": 2006082,
       "sha256": "cf1d236a85663660fe4d502ebdb0f47bb9664754070b1b9efae532bc71a44dc0",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/RolandSuperTenor.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -361,7 +361,7 @@
       "size_bytes": 526870,
       "sha256": "a640990c118fe2734f0d2d43a95070fcef7b0cfb63770d5ae874e2a2b4cc30f5",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Swelk%2527sEnsemble01.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -373,7 +373,7 @@
       "size_bytes": 1494702,
       "sha256": "9cb1a91ecd604dd7ce8df87d182a70863e353c301c1a0067dc44a754112200e8",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Swelk%2527sEnsemble02.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -385,7 +385,7 @@
       "size_bytes": 1546070,
       "sha256": "35c0cca23d23372dfe71e841067d2643533b15a31c270a6d3e999688dd1ce0c8",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Swelk%2527sEnsemble03.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -397,7 +397,7 @@
       "size_bytes": 1059968,
       "sha256": "f56648c562914812541f05f11e7ed3be5f035d1284c03d873f2245bffc0dd5ac",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/TenorSax.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -409,7 +409,7 @@
       "size_bytes": 9704084,
       "sha256": "fc7cfbf97bc58ad7483049e9c93acb651d21b2e576a9f0462813b66ef29f81bb",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Tenor_Saxophone.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -421,7 +421,7 @@
       "size_bytes": 509792,
       "sha256": "579bbab72a7deea16b3700d6073d87524abe349b7a4cf6f2588a49140a3bb51f",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Trumpet3.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -433,7 +433,7 @@
       "size_bytes": 38166188,
       "sha256": "0a55664239cd204959cdfdd705c7dad3635cde447bdaf50658051fd384bf830a",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/UoITrumpet_NV4.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -445,7 +445,7 @@
       "size_bytes": 455712,
       "sha256": "0c691df407cf15343d14e76f43bc456af61dfc9f7e6eec419e021d4ae908857d",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/WT_Trumpet.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -457,7 +457,7 @@
       "size_bytes": 10603796,
       "sha256": "b8d30a291622a61cd420922b99cd8d04ef703f53bbb4c253d88b6422af93240d",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/ZSF_Brass_Ensemble_SE.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -469,7 +469,7 @@
       "size_bytes": 449578,
       "sha256": "55ffe17d3f771be77f224652dedefd414e0f6f48f9ae79fb24026459e88d4f0d",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/ZSF_Brass_Trombone.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -481,7 +481,7 @@
       "size_bytes": 1133162,
       "sha256": "8d0ea97f35b8d66f5165c3cbea6e46b4b3f5e8c5b58e469d3499f48d71f36ca0",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/Zemljak_Overture.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -493,7 +493,7 @@
       "size_bytes": 59212,
       "sha256": "224e8557a0870267b3aeadf7358a266227f326b4a123c037c12e0d824b03fa5a",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/brasswagner.SF2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -505,7 +505,7 @@
       "size_bytes": 731562,
       "sha256": "d66aca7b1d5b1ad5259eb1c4dfa3fef3d4b9669d364624f531ad6fb7220890df",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/brass/shais_brass.sf2",
-      "category": "imported-zanderjaz",
+      "category": "brass",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -517,7 +517,7 @@
       "size_bytes": 1283668,
       "sha256": "ec1e1a2df6ade37ad7ce1bda6ce51b224ab022183525eaaa7ebbd5f2f3910062",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/AlexChoir.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -529,7 +529,7 @@
       "size_bytes": 795794,
       "sha256": "9bb0fb2d55543f041ce867b7079487277382b818cc166f8f3e0b2df75c6f437f",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/Boychoir.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -541,7 +541,7 @@
       "size_bytes": 8661562,
       "sha256": "fc6e417b96e6bc7d824814cf10397551a9714b0e5c45479a93e6e9c7a95dad10",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/Dave%2527sMaleOohs.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -553,7 +553,7 @@
       "size_bytes": 752842,
       "sha256": "a731873cb852bfc209c5cc60b590b447429c354ba06174c8e1bbb633535caf80",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/Flobakks_Choir.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -565,7 +565,7 @@
       "size_bytes": 74958,
       "sha256": "fe23ab477bfbd0b46e53877ebc240153934b72e2c25a351375a8140185cc1a98",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/GothicVox.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -577,7 +577,7 @@
       "size_bytes": 1891162,
       "sha256": "23f9739b7d73f380279838cbab4fc997ce700d12fbc511c2c51b92b2562b1f52",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/HeavenChoir.SF2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -589,7 +589,7 @@
       "size_bytes": 752686,
       "sha256": "944b9fd924e15b7b1503d12c8ca51bdcdafe5ba0f9480f99b1cc42b627e4ab2c",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/KorgAahhs.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -601,7 +601,7 @@
       "size_bytes": 2782380,
       "sha256": "917ebea69c1c28081115247817ace7ddb0ebb9dff2169210b384a7f7820400dc",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/LX-MellotronChoir.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -613,7 +613,7 @@
       "size_bytes": 536518,
       "sha256": "0bdcefe781769f232e37cf9fcee82f5a0123f985571320c13b9e41f99c4dc84a",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/LustyVoices.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -625,7 +625,7 @@
       "size_bytes": 1031768,
       "sha256": "3297ecee7bd4c01a63396d9b00a0a559bd463a2c634bddc46e22725e70a93d4c",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/ManyVox.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -637,7 +637,7 @@
       "size_bytes": 2053034,
       "sha256": "0f19100603562b6697465c35f76f47ebbfe3f4b1c949d796ba544fdb4935be9f",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/Mell%2520Boys%2520Choir.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -649,7 +649,7 @@
       "size_bytes": 3145960,
       "sha256": "92bbd5b20caf09f5a6f10275cf2534b827d66b27787f9becfac2cc5f3244f07d",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/Mell%2520Choir.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -661,7 +661,7 @@
       "size_bytes": 717170,
       "sha256": "d39a8bd52a537de9ee5ad70e3bac52436caee46c8c780d5c2a8710035fd72971",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/Mellotron2.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -673,7 +673,7 @@
       "size_bytes": 6130604,
       "sha256": "a67174f02ad04261b21c860ce296f348a25ac38308a51e49f81f5a2913d7612b",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/MellotronChoir.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -685,7 +685,7 @@
       "size_bytes": 95758,
       "sha256": "0c5df044d99b3100512852aa13d8b682ff1e728fa7e6828e4fac6dc197cf4d78",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/MuteVoxPad.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -697,7 +697,7 @@
       "size_bytes": 1369628,
       "sha256": "fac333e9135cfd77c51633587ccf525a774197288bebd97cc5ef785726253651",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/OperaSingerFemale1.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -709,7 +709,7 @@
       "size_bytes": 2497564,
       "sha256": "c9146749d57f6b4c299097f8c461009184a2a601e962e042c2d646681c7d8fcd",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/OperaSingerFemale2.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -721,7 +721,7 @@
       "size_bytes": 407014,
       "sha256": "dab5e00daceb4550d85dee545c1ebdd4e778f38e66b95dfbc1bd59aae405fc6b",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/OperaSingerFemale3.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -733,7 +733,7 @@
       "size_bytes": 2535234,
       "sha256": "2187622c136772df6ef1bf6e55ab461f07a3b6b0c12e569a43c8816a5eccc674",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/PhilsVoicesolo.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -745,7 +745,7 @@
       "size_bytes": 78752,
       "sha256": "3fe7a07837f34a3683b5bd57c306b74deee96b1d60c2c46f6533cf5117d2e544",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/SimpleVoiceSynth.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -757,7 +757,7 @@
       "size_bytes": 576360,
       "sha256": "4b8311253f31452609c21ac092f816cc8bde29db25103dcafaaef672fba0ba54",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/SoftVoice.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -769,7 +769,7 @@
       "size_bytes": 72582,
       "sha256": "1e7b6615dc2c9bbd198fed41efbe8aa33edd3e9f94218035e5ad376a1baeff48",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/Soul%2520Oohs.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -781,7 +781,7 @@
       "size_bytes": 536506,
       "sha256": "238c5b0deaf7e6e4421bf3297c0e3d46e1ed98bd7e26e07437c0cd480c24f6fe",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/Sum_LustVoices.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -793,7 +793,7 @@
       "size_bytes": 267166,
       "sha256": "1d2cd7c7a24dd3b418ff54afe2bb7b30634a5fd160f9c5796540d8e41e31827d",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/VoiceOfHeaven.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -805,7 +805,7 @@
       "size_bytes": 492334,
       "sha256": "817c859a8404cf5be506a9090e01f78be06b1162ba5d75ca60138e4aa87f4b9a",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/aahhs.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     },
     {
@@ -817,7 +817,7 @@
       "size_bytes": 2969088,
       "sha256": "a548d0db6f9605f09a078010e3661ecb4537c06703b873ef775e5310bd3b8166",
       "url": "https://raw.githubusercontent.com/netgee-k/xlayers-soundfonts/mt5/Imported-ZanderJaz/soundfonts/choirs/mellotron.sf2",
-      "category": "imported-zanderjaz",
+      "category": "choirs",
       "license": "See original source; redistribution rights not verified"
     }
   ]

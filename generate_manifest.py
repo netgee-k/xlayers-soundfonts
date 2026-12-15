@@ -19,8 +19,13 @@ def sha256(path):
 
 def category(path):
     parts = path.relative_to(ROOT).parts
-    if len(parts) > 1:
+
+    if len(parts) >= 3 and parts[0] == "Imported-ZanderJaz":
+        return parts[2].lower()
+
+    if len(parts) >= 2:
         return parts[0].lower().replace(" ", "-")
+
     return "general"
 
 soundfonts = []
